@@ -23,7 +23,7 @@ STUDENTS = [
     "Mika Santos",
     "Juan Dizon",
     "Maria Lopez",
-    "Anica Siruno",
+    "Shanellie Dantes",
 ]
 
 # (student_id, date, status) sample records so the filters have something to show

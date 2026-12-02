@@ -36,7 +36,7 @@ STUDENTS = [
     "Bea Villanueva",
     "Miguel Aquino",
     "Sofia Ramos",
-    "Anica Siruno",
+    "Shanellie Dantes",
 ]
 
 # (student_id, course_id) pairs: 18 enrollments (minimum 15)
